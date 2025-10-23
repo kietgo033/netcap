@@ -1,0 +1,4 @@
+Capturing on 'VMware Network Adapter VMnet8'
+ ** (tshark:18032) 16:17:35.403186 [Main MESSAGE] -- Capture started.
+ ** (tshark:18032) 16:17:35.403289 [Main MESSAGE] -- File: "D:\web capture\netcap\sessions\20251021091734.pcap"
+0 packets captured

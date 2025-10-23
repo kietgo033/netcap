@@ -1,0 +1,3 @@
+Capturing on 'Ethernet'
+ ** (tshark:8492) 15:45:48.272445 [Main MESSAGE] -- Capture started.
+ ** (tshark:8492) 15:45:48.272566 [Main MESSAGE] -- File: "D:\web capture\netcap\sessions\20251017084547.pcap"

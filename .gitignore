@@ -1,0 +1,36 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pytest_cache/
+
+# venv
+.venv/
+venv/
+ENV/
+env/
+
+# tools / build
+dist/
+build/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Secrets / config cục bộ
+.env
+*.local
+*.secret
+*.key
+*.pem
+
+# Logs & temp
+*.log
+*.tmp

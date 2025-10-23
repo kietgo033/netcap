@@ -1,0 +1,4 @@
+Capturing on 'Bluetooth Network Connection'
+ ** (tshark:16672) 08:00:00.658718 [Main MESSAGE] -- Capture started.
+ ** (tshark:16672) 08:00:00.658835 [Main MESSAGE] -- File: "D:\web capture\netcap\sessions\20251023010000.pcap"
+0 packets captured

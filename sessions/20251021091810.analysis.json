@@ -1,0 +1,548 @@
+{
+  "top_src": [
+    [
+      "185.199.109.133",
+      47417
+    ],
+    [
+      "192.168.20.38",
+      27876
+    ],
+    [
+      "142.251.10.190",
+      1509
+    ],
+    [
+      "104.18.32.47",
+      1267
+    ],
+    [
+      "64.233.170.104",
+      914
+    ],
+    [
+      "74.125.200.94",
+      407
+    ],
+    [
+      "43.130.171.128",
+      301
+    ],
+    [
+      "151.101.66.137",
+      182
+    ],
+    [
+      "fe80::7ce0:9b9e:4f00:d40b",
+      163
+    ],
+    [
+      "170.106.62.51",
+      139
+    ]
+  ],
+  "top_dst": [
+    [
+      "192.168.20.38",
+      54107
+    ],
+    [
+      "185.199.109.133",
+      23953
+    ],
+    [
+      "104.18.32.47",
+      557
+    ],
+    [
+      "64.233.170.104",
+      535
+    ],
+    [
+      "142.251.10.190",
+      527
+    ],
+    [
+      "43.130.171.128",
+      285
+    ],
+    [
+      "74.125.200.94",
+      230
+    ],
+    [
+      "ff02::1:ff4c:f130",
+      204
+    ],
+    [
+      "224.0.0.251",
+      150
+    ],
+    [
+      "ff02::1:ff40:33a9",
+      125
+    ]
+  ],
+  "protocols": [
+    [
+      "TCP",
+      40115
+    ],
+    [
+      "TLS",
+      38785
+    ],
+    [
+      "QUIC",
+      1908
+    ],
+    [
+      "DATA",
+      1008
+    ],
+    [
+      "ICMPV6",
+      329
+    ],
+    [
+      "MDNS",
+      232
+    ],
+    [
+      "DNS",
+      163
+    ],
+    [
+      "LLMNR",
+      24
+    ],
+    [
+      "DHCP",
+      9
+    ],
+    [
+      "_WS.MALFORMED",
+      8
+    ]
+  ],
+  "dns_top": [
+    [
+      "www.msn.com",
+      10
+    ],
+    [
+      "th.bing.com",
+      10
+    ],
+    [
+      "dc1-st.ksn.kaspersky-labs.com",
+      10
+    ],
+    [
+      "assets.msn.com",
+      8
+    ],
+    [
+      "dc1.ksn.kaspersky-labs.com",
+      8
+    ],
+    [
+      "autotrack.studyquicks.com",
+      6
+    ],
+    [
+      "www.questionai.com",
+      6
+    ],
+    [
+      "westus-0.in.applicationinsights.azure.com",
+      4
+    ],
+    [
+      "cdn.oaistatic.com",
+      4
+    ],
+    [
+      "www.google.com",
+      3
+    ],
+    [
+      "mobile.events.data.microsoft.com",
+      2
+    ],
+    [
+      "plotly.com",
+      2
+    ],
+    [
+      "v20.events.data.microsoft.com",
+      2
+    ],
+    [
+      "main.vscode-cdn.net",
+      2
+    ],
+    [
+      "v10.events.data.microsoft.com",
+      2
+    ],
+    [
+      "telemetry.individual.githubcopilot.com",
+      2
+    ],
+    [
+      "chatgpt.com",
+      2
+    ],
+    [
+      "optimizationguide-pa.googleapis.com",
+      2
+    ],
+    [
+      "content-autofill.googleapis.com",
+      2
+    ],
+    [
+      "ssl.gstatic.com",
+      2
+    ]
+  ],
+  "beacons": [
+    {
+      "src": "192.168.20.38",
+      "dst": "20.189.172.33",
+      "count": 9,
+      "avg_interval_sec": 0.09,
+      "stdev_interval_sec": 0.09
+    },
+    {
+      "src": "20.189.172.33",
+      "dst": "192.168.20.38",
+      "count": 10,
+      "avg_interval_sec": 0.08,
+      "stdev_interval_sec": 0.09
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "20.44.10.122",
+      "count": 14,
+      "avg_interval_sec": 0.21,
+      "stdev_interval_sec": 0.36
+    },
+    {
+      "src": "20.44.10.122",
+      "dst": "192.168.20.38",
+      "count": 12,
+      "avg_interval_sec": 0.23,
+      "stdev_interval_sec": 0.46
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "43.132.68.233",
+      "count": 7,
+      "avg_interval_sec": 45.01,
+      "stdev_interval_sec": 0.01
+    },
+    {
+      "src": "43.132.68.233",
+      "dst": "192.168.20.38",
+      "count": 7,
+      "avg_interval_sec": 45.01,
+      "stdev_interval_sec": 0.01
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "20.44.10.123",
+      "count": 15,
+      "avg_interval_sec": 0.11,
+      "stdev_interval_sec": 0.11
+    },
+    {
+      "src": "20.44.10.123",
+      "dst": "192.168.20.38",
+      "count": 14,
+      "avg_interval_sec": 0.1,
+      "stdev_interval_sec": 0.11
+    },
+    {
+      "src": "192.168.20.99",
+      "dst": "192.168.20.255",
+      "count": 8,
+      "avg_interval_sec": 34.47,
+      "stdev_interval_sec": 0.27
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "140.82.112.22",
+      "count": 10,
+      "avg_interval_sec": 0.2,
+      "stdev_interval_sec": 0.34
+    },
+    {
+      "src": "140.82.112.22",
+      "dst": "192.168.20.38",
+      "count": 13,
+      "avg_interval_sec": 0.15,
+      "stdev_interval_sec": 0.3
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "27.77.82.145",
+      "count": 47,
+      "avg_interval_sec": 0.1,
+      "stdev_interval_sec": 0.69
+    },
+    {
+      "src": "27.77.82.145",
+      "dst": "192.168.20.38",
+      "count": 107,
+      "avg_interval_sec": 0.04,
+      "stdev_interval_sec": 0.46
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "79.133.169.24",
+      "count": 5,
+      "avg_interval_sec": 60.0,
+      "stdev_interval_sec": 0.0
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "20.189.172.76",
+      "count": 18,
+      "avg_interval_sec": 0.26,
+      "stdev_interval_sec": 0.67
+    },
+    {
+      "src": "20.189.172.76",
+      "dst": "192.168.20.38",
+      "count": 20,
+      "avg_interval_sec": 0.23,
+      "stdev_interval_sec": 0.64
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "74.125.24.138",
+      "count": 18,
+      "avg_interval_sec": 0.12,
+      "stdev_interval_sec": 0.34
+    },
+    {
+      "src": "74.125.24.138",
+      "dst": "192.168.20.38",
+      "count": 20,
+      "avg_interval_sec": 0.11,
+      "stdev_interval_sec": 0.33
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "172.217.194.113",
+      "count": 21,
+      "avg_interval_sec": 0.0,
+      "stdev_interval_sec": 0.01
+    },
+    {
+      "src": "172.217.194.113",
+      "dst": "192.168.20.38",
+      "count": 32,
+      "avg_interval_sec": 0.0,
+      "stdev_interval_sec": 0.01
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "142.251.10.84",
+      "count": 16,
+      "avg_interval_sec": 0.1,
+      "stdev_interval_sec": 0.34
+    },
+    {
+      "src": "142.251.10.84",
+      "dst": "192.168.20.38",
+      "count": 17,
+      "avg_interval_sec": 0.1,
+      "stdev_interval_sec": 0.34
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "142.251.10.113",
+      "count": 19,
+      "avg_interval_sec": 0.01,
+      "stdev_interval_sec": 0.01
+    },
+    {
+      "src": "142.251.10.113",
+      "dst": "192.168.20.38",
+      "count": 28,
+      "avg_interval_sec": 0.0,
+      "stdev_interval_sec": 0.01
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "142.251.12.95",
+      "count": 8,
+      "avg_interval_sec": 0.01,
+      "stdev_interval_sec": 0.01
+    },
+    {
+      "src": "142.251.12.95",
+      "dst": "192.168.20.38",
+      "count": 12,
+      "avg_interval_sec": 0.01,
+      "stdev_interval_sec": 0.02
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "185.199.109.133",
+      "count": 23953,
+      "avg_interval_sec": 0.0,
+      "stdev_interval_sec": 0.29
+    },
+    {
+      "src": "185.199.109.133",
+      "dst": "192.168.20.38",
+      "count": 47417,
+      "avg_interval_sec": 0.0,
+      "stdev_interval_sec": 0.21
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "74.125.24.141",
+      "count": 15,
+      "avg_interval_sec": 0.01,
+      "stdev_interval_sec": 0.01
+    },
+    {
+      "src": "74.125.24.141",
+      "dst": "192.168.20.38",
+      "count": 15,
+      "avg_interval_sec": 0.0,
+      "stdev_interval_sec": 0.01
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "192.0.73.2",
+      "count": 7,
+      "avg_interval_sec": 0.04,
+      "stdev_interval_sec": 0.03
+    },
+    {
+      "src": "192.0.73.2",
+      "dst": "192.168.20.38",
+      "count": 6,
+      "avg_interval_sec": 0.03,
+      "stdev_interval_sec": 0.02
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "192.0.77.2",
+      "count": 8,
+      "avg_interval_sec": 0.06,
+      "stdev_interval_sec": 0.04
+    },
+    {
+      "src": "192.0.77.2",
+      "dst": "192.168.20.38",
+      "count": 7,
+      "avg_interval_sec": 0.05,
+      "stdev_interval_sec": 0.02
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "172.217.194.93",
+      "count": 19,
+      "avg_interval_sec": 0.01,
+      "stdev_interval_sec": 0.03
+    },
+    {
+      "src": "172.217.194.93",
+      "dst": "192.168.20.38",
+      "count": 19,
+      "avg_interval_sec": 0.01,
+      "stdev_interval_sec": 0.03
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "35.190.80.1",
+      "count": 11,
+      "avg_interval_sec": 0.05,
+      "stdev_interval_sec": 0.07
+    },
+    {
+      "src": "35.190.80.1",
+      "dst": "192.168.20.38",
+      "count": 11,
+      "avg_interval_sec": 0.06,
+      "stdev_interval_sec": 0.07
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "104.18.38.233",
+      "count": 10,
+      "avg_interval_sec": 0.03,
+      "stdev_interval_sec": 0.02
+    },
+    {
+      "src": "104.18.38.233",
+      "dst": "192.168.20.38",
+      "count": 10,
+      "avg_interval_sec": 0.03,
+      "stdev_interval_sec": 0.03
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "40.126.35.144",
+      "count": 8,
+      "avg_interval_sec": 0.06,
+      "stdev_interval_sec": 0.1
+    },
+    {
+      "src": "40.126.35.144",
+      "dst": "192.168.20.38",
+      "count": 15,
+      "avg_interval_sec": 0.03,
+      "stdev_interval_sec": 0.07
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "104.215.41.138",
+      "count": 11,
+      "avg_interval_sec": 0.04,
+      "stdev_interval_sec": 0.06
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "40.74.81.198",
+      "count": 10,
+      "avg_interval_sec": 0.04,
+      "stdev_interval_sec": 0.04
+    },
+    {
+      "src": "40.74.81.198",
+      "dst": "192.168.20.38",
+      "count": 13,
+      "avg_interval_sec": 0.02,
+      "stdev_interval_sec": 0.03
+    },
+    {
+      "src": "104.215.41.138",
+      "dst": "192.168.20.38",
+      "count": 16,
+      "avg_interval_sec": 0.02,
+      "stdev_interval_sec": 0.04
+    },
+    {
+      "src": "192.168.20.38",
+      "dst": "52.123.129.14",
+      "count": 8,
+      "avg_interval_sec": 0.03,
+      "stdev_interval_sec": 0.07
+    },
+    {
+      "src": "52.123.129.14",
+      "dst": "192.168.20.38",
+      "count": 11,
+      "avg_interval_sec": 0.02,
+      "stdev_interval_sec": 0.06
+    }
+  ]
+}
